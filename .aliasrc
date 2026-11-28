@@ -1,0 +1,16 @@
+
+alias ls='lsd -lh --group-directories-first'
+alias la='lsd -lAh --group-directories-first'
+alias tree='lsd --tree --depth 3 --group-directories-first'
+alias tral='lsd --tree -lA --group-directories-first'
+alias trdev='tral -I .git -I build -I out'
+alias mv='mv -v'
+alias cp='cp -vp'
+alias diff='diff --color=auto'
+alias grep='grep --color=auto'
+alias cat='bat'
+alias dotfiles='git --git-dir="$HOME/.dotfiles/" --work-tree="$HOME"'
+alias top='btop'
+alias df='duf'
+alias du='dust'
+

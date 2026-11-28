@@ -1,0 +1,16 @@
+[core]
+    editor = nvim
+[credential "https://github.com"]
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = !gh auth git-credential
+[init]
+	defaultBranch = main
+[user]
+	email = mail@stephen-lewis.me.uk
+	name = Stephen Lewis
+	signingkey = FB927C1362D3131D81FFA21A8A362597B68FA73F
+[commit]
+	gpgsign = true
+[tag]
+	gpgSign = true

@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+
+case "$OSTYPE" in
+    linux*)
+        pacman -S --needed \
+            zsh \
+            git \
+            neovim \
+            tmux \
+            github-cli \
+            zoxide \
+            fzf \
+            lsd \
+            bat \
+            btop \
+            duf \
+            dust \
+            less \
+            zsh-autosuggestions \
+            zsh-syntax-highlighting
+        ;;
+    darwin*)
+        port install \
+            zsh \
+            git \
+            neovim \
+            tmux \
+            gh \
+            zoxide \
+            fzf \
+            lsd \
+            bat \
+            btop \
+            duf \
+            dust \
+            less \
+            zsh-autosuggestions \
+            zsh-syntax-highlighting
+        ;;
+esac
