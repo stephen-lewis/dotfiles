@@ -4,6 +4,7 @@ case "$OSTYPE" in
         export GTK_THEME=Adwaita:dark
         export GTK2_RC_FILES=/usr/share/themes/Adwaita-dark/gtk-2.0/gtkrc
         export QT_STYLE_OVERRIDE=Adwaita-Dark
+        export MAKEFLAGS="-j$(nproc)"
         case "$MACHTYPE" in
             x86_64*)
                 export CFLAGS="-march=native -mtune=native -O2 -pipe"
@@ -15,11 +16,11 @@ case "$OSTYPE" in
         ;;
     darwin*)
         export PATH="$HOME/.local/bin:/opt/local/bin:/opt/local/sbin:$PATH"
+        export MAKEFLAGS="-j$(sysctl -n hw.logicalcpu)"
         export CFLAGS="-O2"
         ;;
 esac
 
-export MAKEFLAGS="-j$(nproc)"
 export CXXFLAGS="$CFLAGS"
 
 export LESS='-R --use-color -Dd+r$Du+b$'
